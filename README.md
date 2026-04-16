@@ -1,1 +1,2 @@
 # My Project 
+This is my Git assignment project
